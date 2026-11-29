@@ -1807,6 +1807,7 @@ https://leetcode.com/problems/find-the-maximum-sum-of-node-values/description/?e
 * [1880. Check if Word Equals Summation of Two Words](https://leetcode.com/problems/check-if-word-equals-summation-of-two-words/description/?envType=problem-list-v2&envId=2cmnhthh)
 * [3946. Maximum Number of Items From Sale I](https://leetcode.com/problems/maximum-number-of-items-from-sale-i/description/?envType=daily-question&envId=2026-11-27)
 * [3947. Maximum Number of Items From Sale II](https://leetcode.com/problems/maximum-number-of-items-from-sale-ii/description/?envType=daily-question&envId=2026-11-28)
+* [2076. Process Restricted Friend Requests](https://leetcode.com/problems/process-restricted-friend-requests/description/?envType=daily-question&envId=2026-11-29)
 
 
 ### Exercise Templates for Various Languages
@@ -3620,3 +3621,4 @@ https://leetcode.com/problems/find-the-maximum-sum-of-node-values/description/?e
 * [1880. Check if Word Equals Summation of Two Words](https://leetcode.com/problems/check-if-word-equals-summation-of-two-words/description/?envType=problem-list-v2&envId=2cmnhthh)
 * [3946. Maximum Number of Items From Sale I](https://leetcode.com/problems/maximum-number-of-items-from-sale-i/description/?envType=daily-question&envId=2026-11-27)
 * [3947. Maximum Number of Items From Sale II](https://leetcode.com/problems/maximum-number-of-items-from-sale-ii/description/?envType=daily-question&envId=2026-11-28)
+* [2076. Process Restricted Friend Requests](https://leetcode.com/problems/process-restricted-friend-requests/description/?envType=daily-question&envId=2026-11-29)
