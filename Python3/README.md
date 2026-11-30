@@ -1816,3 +1816,4 @@ Replace `template` with the correct problem name.
 * [3946. Maximum Number of Items From Sale I](https://leetcode.com/problems/maximum-number-of-items-from-sale-i/description/?envType=daily-question&envId=2026-11-27)
 * [3947. Maximum Number of Items From Sale II](https://leetcode.com/problems/maximum-number-of-items-from-sale-ii/description/?envType=daily-question&envId=2026-11-28)
 * [2076. Process Restricted Friend Requests](https://leetcode.com/problems/process-restricted-friend-requests/description/?envType=daily-question&envId=2026-11-29)
+* [598. Range Addition II](https://leetcode.com/problems/range-addition-ii/description/?envType=problem-list-v2&envId=2cmnhthh)
