@@ -1810,6 +1810,7 @@ https://leetcode.com/problems/find-the-maximum-sum-of-node-values/description/?e
 * [2076. Process Restricted Friend Requests](https://leetcode.com/problems/process-restricted-friend-requests/description/?envType=daily-question&envId=2026-11-29)
 * [598. Range Addition II](https://leetcode.com/problems/range-addition-ii/description/?envType=problem-list-v2&envId=2cmnhthh)
 * [1201. Ugly Number III](https://leetcode.com/problems/ugly-number-iii/description/?envType=daily-question&envId=2026-12-01)
+* [468. Validate IP Address]{https://leetcode.com/problems/validate-ip-address/description/?envType=problem-list-v2&envId=ng5yboc7}
 
 
 ### Exercise Templates for Various Languages
@@ -3626,3 +3627,4 @@ https://leetcode.com/problems/find-the-maximum-sum-of-node-values/description/?e
 * [2076. Process Restricted Friend Requests](https://leetcode.com/problems/process-restricted-friend-requests/description/?envType=daily-question&envId=2026-11-29)
 * [598. Range Addition II](https://leetcode.com/problems/range-addition-ii/description/?envType=problem-list-v2&envId=2cmnhthh)
 * [1201. Ugly Number III](https://leetcode.com/problems/ugly-number-iii/description/?envType=daily-question&envId=2026-12-01)
+* [468. Validate IP Address]{https://leetcode.com/problems/validate-ip-address/description/?envType=problem-list-v2&envId=ng5yboc7}
