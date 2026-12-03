@@ -1819,3 +1819,4 @@ Replace `template` with the correct problem name.
 * [598. Range Addition II](https://leetcode.com/problems/range-addition-ii/description/?envType=problem-list-v2&envId=2cmnhthh)
 * [1201. Ugly Number III](https://leetcode.com/problems/ugly-number-iii/description/?envType=daily-question&envId=2026-12-01)
 * [468. Validate IP Address]{https://leetcode.com/problems/validate-ip-address/description/?envType=problem-list-v2&envId=ng5yboc7}
+* [1619. Mean of Array After Removing Some Elements](https://leetcode.com/problems/mean-of-array-after-removing-some-elements/description/?envType=problem-list-v2&envId=2cmnhthh)
