@@ -1,0 +1,43 @@
+# needed for python unit testings
+# https://docs.python.org/3/library/unittest.html
+import unittest
+
+# required for type hinting
+# https://mypy.readthedocs.io/en/stable/cheat_sheet_py3.html
+from typing import List, Dict, Set, Optional
+
+class Solution:
+    '''
+    Given a string s of length n consisting of lowercase English letters.
+
+    Return the smallest index i such that s[i] == s[n - i - 1].
+
+    If no such index exists, return -1
+    '''
+    def firstMatchingIndex(self, s: str) -> int:
+        for i in range(len(s)//2 + len(s)%2):
+            if s[i] == s[len(s)-i-1]:
+                return i
+        return -1
+
+class UnitTesting(unittest.TestCase):
+    def test_one(self):
+        s = Solution()
+        i = "abcacbd"
+        o = 1
+        self.assertEqual(s.firstMatchingIndex(i), o)
+
+    def test_two(self):
+        s = Solution()
+        i = "abc"
+        o = 1
+        self.assertEqual(s.firstMatchingIndex(i), o)
+
+    def test_three(self):
+        s = Solution()
+        i = "abcdab"
+        o = -1
+        self.assertEqual(s.firstMatchingIndex(i), o)
+
+if __name__ == '__main__':
+    unittest.main(verbosity=2)
