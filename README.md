@@ -1813,6 +1813,7 @@ https://leetcode.com/problems/find-the-maximum-sum-of-node-values/description/?e
 * [468. Validate IP Address]{https://leetcode.com/problems/validate-ip-address/description/?envType=problem-list-v2&envId=ng5yboc7}
 * [1619. Mean of Array After Removing Some Elements](https://leetcode.com/problems/mean-of-array-after-removing-some-elements/description/?envType=problem-list-v2&envId=2cmnhthh)
 * [3884. First Matching Character From Both Ends](https://leetcode.com/problems/first-matching-character-from-both-ends/description/?envType=daily-question&envId=2026-12-04)
+* [3561. Resulting String After Adjacent Removals](https://leetcode.com/problems/resulting-string-after-adjacent-removals/description/?envType=daily-question&envId=2026-12-05)
 
 
 ### Exercise Templates for Various Languages
@@ -3632,3 +3633,4 @@ https://leetcode.com/problems/find-the-maximum-sum-of-node-values/description/?e
 * [468. Validate IP Address]{https://leetcode.com/problems/validate-ip-address/description/?envType=problem-list-v2&envId=ng5yboc7}
 * [1619. Mean of Array After Removing Some Elements](https://leetcode.com/problems/mean-of-array-after-removing-some-elements/description/?envType=problem-list-v2&envId=2cmnhthh)
 * [3884. First Matching Character From Both Ends](https://leetcode.com/problems/first-matching-character-from-both-ends/description/?envType=daily-question&envId=2026-12-04)
+* [3561. Resulting String After Adjacent Removals](https://leetcode.com/problems/resulting-string-after-adjacent-removals/description/?envType=daily-question&envId=2026-12-05)
