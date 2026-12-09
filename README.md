@@ -1817,6 +1817,7 @@ https://leetcode.com/problems/find-the-maximum-sum-of-node-values/description/?e
 * [1031. Maximum Sum of Two Non-Overlapping Subarrays](https://leetcode.com/problems/maximum-sum-of-two-non-overlapping-subarrays/description/?envType=problem-list-v2&envId=ng5yboc7)
 * [2086. Minimum Number of Food Buckets to Feed the Hamsters](https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/description/?envType=daily-question&envId=2026-12-07)
 * [2517. Maximum Tastiness of Candy Basket](https://leetcode.com/problems/maximum-tastiness-of-candy-basket/description/?envType=problem-list-v2&envId=ng5yboc7)
+* [2301. Match Substring After Replacement](https://leetcode.com/problems/match-substring-after-replacement/description/?envType=daily-question&envId=2026-12-09)
 
 
 ### Exercise Templates for Various Languages
@@ -3640,3 +3641,4 @@ https://leetcode.com/problems/find-the-maximum-sum-of-node-values/description/?e
 * [1031. Maximum Sum of Two Non-Overlapping Subarrays](https://leetcode.com/problems/maximum-sum-of-two-non-overlapping-subarrays/description/?envType=problem-list-v2&envId=ng5yboc7)
 * [2086. Minimum Number of Food Buckets to Feed the Hamsters](https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/description/?envType=daily-question&envId=2026-12-07)
 * [2517. Maximum Tastiness of Candy Basket](https://leetcode.com/problems/maximum-tastiness-of-candy-basket/description/?envType=problem-list-v2&envId=ng5yboc7)
+* [2301. Match Substring After Replacement](https://leetcode.com/problems/match-substring-after-replacement/description/?envType=daily-question&envId=2026-12-09)
