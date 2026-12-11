@@ -1827,3 +1827,4 @@ Replace `template` with the correct problem name.
 * [2517. Maximum Tastiness of Candy Basket](https://leetcode.com/problems/maximum-tastiness-of-candy-basket/description/?envType=problem-list-v2&envId=ng5yboc7)
 * [2301. Match Substring After Replacement](https://leetcode.com/problems/match-substring-after-replacement/description/?envType=daily-question&envId=2026-12-09)
 * [2295. Replace Elements in an Array](https://leetcode.com/problems/replace-elements-in-an-array/description/?envType=daily-question&envId=2026-12-10)
+* [3983. Subsequence After One Replacement](https://leetcode.com/problems/subsequence-after-one-replacement/description/?envType=daily-question&envId=2026-12-11)
