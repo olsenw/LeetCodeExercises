@@ -1820,6 +1820,7 @@ https://leetcode.com/problems/find-the-maximum-sum-of-node-values/description/?e
 * [2301. Match Substring After Replacement](https://leetcode.com/problems/match-substring-after-replacement/description/?envType=daily-question&envId=2026-12-09)
 * [2295. Replace Elements in an Array](https://leetcode.com/problems/replace-elements-in-an-array/description/?envType=daily-question&envId=2026-12-10)
 * [3983. Subsequence After One Replacement](https://leetcode.com/problems/subsequence-after-one-replacement/description/?envType=daily-question&envId=2026-12-11)
+* [3732. Maximum Product of Three Elements After One Replacement](https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/description/?envType=daily-question&envId=2026-12-12)
 
 
 ### Exercise Templates for Various Languages
@@ -3646,3 +3647,4 @@ https://leetcode.com/problems/find-the-maximum-sum-of-node-values/description/?e
 * [2301. Match Substring After Replacement](https://leetcode.com/problems/match-substring-after-replacement/description/?envType=daily-question&envId=2026-12-09)
 * [2295. Replace Elements in an Array](https://leetcode.com/problems/replace-elements-in-an-array/description/?envType=daily-question&envId=2026-12-10)
 * [3983. Subsequence After One Replacement](https://leetcode.com/problems/subsequence-after-one-replacement/description/?envType=daily-question&envId=2026-12-11)
+* [3732. Maximum Product of Three Elements After One Replacement](https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/description/?envType=daily-question&envId=2026-12-12)
