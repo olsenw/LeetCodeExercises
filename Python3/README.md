@@ -1829,3 +1829,4 @@ Replace `template` with the correct problem name.
 * [2295. Replace Elements in an Array](https://leetcode.com/problems/replace-elements-in-an-array/description/?envType=daily-question&envId=2026-12-10)
 * [3983. Subsequence After One Replacement](https://leetcode.com/problems/subsequence-after-one-replacement/description/?envType=daily-question&envId=2026-12-11)
 * [3732. Maximum Product of Three Elements After One Replacement](https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/description/?envType=daily-question&envId=2026-12-12)
+* [2937. Make Three Strings Equal](https://leetcode.com/problems/make-three-strings-equal/description/)
