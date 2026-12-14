@@ -1822,6 +1822,7 @@ https://leetcode.com/problems/find-the-maximum-sum-of-node-values/description/?e
 * [3983. Subsequence After One Replacement](https://leetcode.com/problems/subsequence-after-one-replacement/description/?envType=daily-question&envId=2026-12-11)
 * [3732. Maximum Product of Three Elements After One Replacement](https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/description/?envType=daily-question&envId=2026-12-12)
 * [2937. Make Three Strings Equal](https://leetcode.com/problems/make-three-strings-equal/description/)
+* [2088. Count Fertile Pyramids in a Land](https://leetcode.com/problems/count-fertile-pyramids-in-a-land/description/?envType=daily-question&envId=2026-12-14)
 
 
 ### Exercise Templates for Various Languages
@@ -3650,3 +3651,4 @@ https://leetcode.com/problems/find-the-maximum-sum-of-node-values/description/?e
 * [3983. Subsequence After One Replacement](https://leetcode.com/problems/subsequence-after-one-replacement/description/?envType=daily-question&envId=2026-12-11)
 * [3732. Maximum Product of Three Elements After One Replacement](https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/description/?envType=daily-question&envId=2026-12-12)
 * [2937. Make Three Strings Equal](https://leetcode.com/problems/make-three-strings-equal/description/)
+* [2088. Count Fertile Pyramids in a Land](https://leetcode.com/problems/count-fertile-pyramids-in-a-land/description/?envType=daily-question&envId=2026-12-14)
