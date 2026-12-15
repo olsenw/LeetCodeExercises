@@ -1831,3 +1831,4 @@ Replace `template` with the correct problem name.
 * [3732. Maximum Product of Three Elements After One Replacement](https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/description/?envType=daily-question&envId=2026-12-12)
 * [2937. Make Three Strings Equal](https://leetcode.com/problems/make-three-strings-equal/description/)
 * [2088. Count Fertile Pyramids in a Land](https://leetcode.com/problems/count-fertile-pyramids-in-a-land/description/?envType=daily-question&envId=2026-12-14)
+* [4106. Find Mismatched Segments Between Two Strings](https://leetcode.com/problems/find-mismatched-segments-between-two-strings/description/)
