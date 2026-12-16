@@ -1824,6 +1824,7 @@ https://leetcode.com/problems/find-the-maximum-sum-of-node-values/description/?e
 * [2937. Make Three Strings Equal](https://leetcode.com/problems/make-three-strings-equal/description/)
 * [2088. Count Fertile Pyramids in a Land](https://leetcode.com/problems/count-fertile-pyramids-in-a-land/description/?envType=daily-question&envId=2026-12-14)
 * [4106. Find Mismatched Segments Between Two Strings](https://leetcode.com/problems/find-mismatched-segments-between-two-strings/description/)
+* [3738. Longest Non-Decreasing Subarray After Replacing at Most One Element](https://leetcode.com/problems/longest-non-decreasing-subarray-after-replacing-at-most-one-element/description/?envType=daily-question&envId=2026-12-16)
 
 
 ### Exercise Templates for Various Languages
@@ -3654,3 +3655,4 @@ https://leetcode.com/problems/find-the-maximum-sum-of-node-values/description/?e
 * [2937. Make Three Strings Equal](https://leetcode.com/problems/make-three-strings-equal/description/)
 * [2088. Count Fertile Pyramids in a Land](https://leetcode.com/problems/count-fertile-pyramids-in-a-land/description/?envType=daily-question&envId=2026-12-14)
 * [4106. Find Mismatched Segments Between Two Strings](https://leetcode.com/problems/find-mismatched-segments-between-two-strings/description/)
+* [3738. Longest Non-Decreasing Subarray After Replacing at Most One Element](https://leetcode.com/problems/longest-non-decreasing-subarray-after-replacing-at-most-one-element/description/?envType=daily-question&envId=2026-12-16)
