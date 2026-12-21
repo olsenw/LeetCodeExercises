@@ -1837,3 +1837,4 @@ Replace `template` with the correct problem name.
 * [3500. Minimum Cost to Divide Array Into Subarrays](https://leetcode.com/problems/minimum-cost-to-divide-array-into-subarrays/description/?envType=daily-question&envId=2026-12-18)
 * [1763. Longest Nice Substring](https://leetcode.com/problems/longest-nice-substring/description/?envType=problem-list-v2&envId=2cmnhthh)
 * [2104. Sum of Subarray Ranges](https://leetcode.com/problems/sum-of-subarray-ranges/description/?envType=daily-question&envId=2026-12-20)
+* [2060. Check if an Original String Exists Given Two Encoded Strings](https://leetcode.com/problems/check-if-an-original-string-exists-given-two-encoded-strings/description/?envType=daily-question&envId=2026-12-21)
