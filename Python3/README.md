@@ -1838,3 +1838,4 @@ Replace `template` with the correct problem name.
 * [1763. Longest Nice Substring](https://leetcode.com/problems/longest-nice-substring/description/?envType=problem-list-v2&envId=2cmnhthh)
 * [2104. Sum of Subarray Ranges](https://leetcode.com/problems/sum-of-subarray-ranges/description/?envType=daily-question&envId=2026-12-20)
 * [2060. Check if an Original String Exists Given Two Encoded Strings](https://leetcode.com/problems/check-if-an-original-string-exists-given-two-encoded-strings/description/?envType=daily-question&envId=2026-12-21)
+* [3545. Minimum Deletions for At Most K Distinct Characters](https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/description/?envType=daily-question&envId=2026-12-22)
