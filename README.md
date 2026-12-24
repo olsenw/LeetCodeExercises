@@ -1832,6 +1832,7 @@ https://leetcode.com/problems/find-the-maximum-sum-of-node-values/description/?e
 * [2060. Check if an Original String Exists Given Two Encoded Strings](https://leetcode.com/problems/check-if-an-original-string-exists-given-two-encoded-strings/description/?envType=daily-question&envId=2026-12-21)
 * [3545. Minimum Deletions for At Most K Distinct Characters](https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/description/?envType=daily-question&envId=2026-12-22)
 * [2262. Total Appeal of A String](https://leetcode.com/problems/total-appeal-of-a-string/description/?envType=daily-question&envId=2026-12-23)
+* [2525. Categorize Box According to Criteria](https://leetcode.com/problems/categorize-box-according-to-criteria/description/?envType=problem-list-v2&envId=2cmnhthh)
 
 
 ### Exercise Templates for Various Languages
@@ -3670,3 +3671,4 @@ https://leetcode.com/problems/find-the-maximum-sum-of-node-values/description/?e
 * [2060. Check if an Original String Exists Given Two Encoded Strings](https://leetcode.com/problems/check-if-an-original-string-exists-given-two-encoded-strings/description/?envType=daily-question&envId=2026-12-21)
 * [3545. Minimum Deletions for At Most K Distinct Characters](https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/description/?envType=daily-question&envId=2026-12-22)
 * [2262. Total Appeal of A String](https://leetcode.com/problems/total-appeal-of-a-string/description/?envType=daily-question&envId=2026-12-23)
+* [2525. Categorize Box According to Criteria](https://leetcode.com/problems/categorize-box-according-to-criteria/description/?envType=problem-list-v2&envId=2cmnhthh)
