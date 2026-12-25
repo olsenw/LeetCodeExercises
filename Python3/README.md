@@ -1841,3 +1841,4 @@ Replace `template` with the correct problem name.
 * [3545. Minimum Deletions for At Most K Distinct Characters](https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/description/?envType=daily-question&envId=2026-12-22)
 * [2262. Total Appeal of A String](https://leetcode.com/problems/total-appeal-of-a-string/description/?envType=daily-question&envId=2026-12-23)
 * [2525. Categorize Box According to Criteria](https://leetcode.com/problems/categorize-box-according-to-criteria/description/?envType=problem-list-v2&envId=2cmnhthh)
+* [672. Bulb Switcher II](https://leetcode.com/problems/bulb-switcher-ii/description/?envType=daily-question&envId=2026-12-25)
