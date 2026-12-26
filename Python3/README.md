@@ -1842,3 +1842,4 @@ Replace `template` with the correct problem name.
 * [2262. Total Appeal of A String](https://leetcode.com/problems/total-appeal-of-a-string/description/?envType=daily-question&envId=2026-12-23)
 * [2525. Categorize Box According to Criteria](https://leetcode.com/problems/categorize-box-according-to-criteria/description/?envType=problem-list-v2&envId=2cmnhthh)
 * [672. Bulb Switcher II](https://leetcode.com/problems/bulb-switcher-ii/description/?envType=daily-question&envId=2026-12-25)
+* [2511. Maximum Enemy Forts That Can Be Captured](https://leetcode.com/problems/maximum-enemy-forts-that-can-be-captured/description/?envType=problem-list-v2&envId=2cmnhthh)
