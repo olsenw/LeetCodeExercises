@@ -1844,3 +1844,4 @@ Replace `template` with the correct problem name.
 * [672. Bulb Switcher II](https://leetcode.com/problems/bulb-switcher-ii/description/?envType=daily-question&envId=2026-12-25)
 * [2511. Maximum Enemy Forts That Can Be Captured](https://leetcode.com/problems/maximum-enemy-forts-that-can-be-captured/description/?envType=problem-list-v2&envId=2cmnhthh)
 * [3142. Check if Grid Satisfies Conditions](https://leetcode.com/problems/check-if-grid-satisfies-conditions/description/?envType=problem-list-v2&envId=2cmnhthh)
+* [3964. Minimum Lights to Illuminate a Road](https://leetcode.com/problems/minimum-lights-to-illuminate-a-road/description/?envType=daily-question&envId=2026-12-28)
