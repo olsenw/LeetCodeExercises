@@ -1837,6 +1837,7 @@ https://leetcode.com/problems/find-the-maximum-sum-of-node-values/description/?e
 * [2511. Maximum Enemy Forts That Can Be Captured](https://leetcode.com/problems/maximum-enemy-forts-that-can-be-captured/description/?envType=problem-list-v2&envId=2cmnhthh)
 * [3142. Check if Grid Satisfies Conditions](https://leetcode.com/problems/check-if-grid-satisfies-conditions/description/?envType=problem-list-v2&envId=2cmnhthh)
 * [3964. Minimum Lights to Illuminate a Road](https://leetcode.com/problems/minimum-lights-to-illuminate-a-road/description/?envType=daily-question&envId=2026-12-28)
+* [3530. Maximum Profit from Valid Topological Order in DAG](https://leetcode.com/problems/maximum-profit-from-valid-topological-order-in-dag/description/?envType=daily-question&envId=2026-12-29)
 
 
 ### Exercise Templates for Various Languages
@@ -3680,3 +3681,4 @@ https://leetcode.com/problems/find-the-maximum-sum-of-node-values/description/?e
 * [2511. Maximum Enemy Forts That Can Be Captured](https://leetcode.com/problems/maximum-enemy-forts-that-can-be-captured/description/?envType=problem-list-v2&envId=2cmnhthh)
 * [3142. Check if Grid Satisfies Conditions](https://leetcode.com/problems/check-if-grid-satisfies-conditions/description/?envType=problem-list-v2&envId=2cmnhthh)
 * [3964. Minimum Lights to Illuminate a Road](https://leetcode.com/problems/minimum-lights-to-illuminate-a-road/description/?envType=daily-question&envId=2026-12-28)
+* [3530. Maximum Profit from Valid Topological Order in DAG](https://leetcode.com/problems/maximum-profit-from-valid-topological-order-in-dag/description/?envType=daily-question&envId=2026-12-29)
