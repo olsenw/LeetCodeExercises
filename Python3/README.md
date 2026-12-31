@@ -1847,3 +1847,4 @@ Replace `template` with the correct problem name.
 * [3964. Minimum Lights to Illuminate a Road](https://leetcode.com/problems/minimum-lights-to-illuminate-a-road/description/?envType=daily-question&envId=2026-12-28)
 * [3530. Maximum Profit from Valid Topological Order in DAG](https://leetcode.com/problems/maximum-profit-from-valid-topological-order-in-dag/description/?envType=daily-question&envId=2026-12-29)
 * [2293. Min Max Game](https://leetcode.com/problems/min-max-game/description/?envType=problem-list-v2&envId=2cmnhthh)
+* [3866. First Unique Even Element](https://leetcode.com/problems/first-unique-even-element/description/?envType=problem-list-v2&envId=2cmnhthh)
