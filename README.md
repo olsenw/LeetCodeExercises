@@ -1841,6 +1841,7 @@ https://leetcode.com/problems/find-the-maximum-sum-of-node-values/description/?e
 * [2293. Min Max Game](https://leetcode.com/problems/min-max-game/description/?envType=problem-list-v2&envId=2cmnhthh)
 * [3866. First Unique Even Element](https://leetcode.com/problems/first-unique-even-element/description/?envType=problem-list-v2&envId=2cmnhthh)
 * [3921. Score Validator](https://leetcode.com/problems/score-validator/description/?envType=problem-list-v2&envId=2cmnhthh)
+* [2643. Row With Maximum Ones](https://leetcode.com/problems/row-with-maximum-ones/description/?envType=problem-list-v2&envId=2cmnhthh)
 
 
 ### Exercise Templates for Various Languages
@@ -3688,3 +3689,4 @@ https://leetcode.com/problems/find-the-maximum-sum-of-node-values/description/?e
 * [2293. Min Max Game](https://leetcode.com/problems/min-max-game/description/?envType=problem-list-v2&envId=2cmnhthh)
 * [3866. First Unique Even Element](https://leetcode.com/problems/first-unique-even-element/description/?envType=problem-list-v2&envId=2cmnhthh)
 * [3921. Score Validator](https://leetcode.com/problems/score-validator/description/?envType=problem-list-v2&envId=2cmnhthh)
+* [2643. Row With Maximum Ones](https://leetcode.com/problems/row-with-maximum-ones/description/?envType=problem-list-v2&envId=2cmnhthh)
